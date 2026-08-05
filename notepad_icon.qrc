@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/notepad_image">
+        <file>notepad-vector-icon.jpg</file>
+    </qresource>
+</RCC>
